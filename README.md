@@ -9,6 +9,6 @@ The hero is a live, interactive 3D chest PET/CT point cloud: it breathes out of
 alignment, then AI registration locks the lesion into place. Drag to rotate,
 scrub the alignment slider, toggle CT/PET/Lesion layers.
 
-**Live:** https://jalaluddinakbar.github.io/jalaluddinakbar-site/
+**Live:** https://jalaluddinakbar.github.io/
 
 Single self-contained `index.html` — no libraries, no build step.
