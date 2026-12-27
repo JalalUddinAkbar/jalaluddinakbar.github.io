@@ -8,6 +8,7 @@ Plain HTML, CSS and one script. No build step and no libraries.
 - `assets/chest.bin`: the 3D points, made from the 3D Slicer CTChest sample (see `assets/CT-DATA-LICENSE.txt`, which must stay with the site). The PET layer is simulated.
 - `assets/page.js`: journey animation, filters, tools and contact form.
 - `assets/chest-detail.bin`: extra vessel points, loaded when the visitor starts to scroll.
+- `assets/fields.js`: the three moving pictures in Research. Data: `xray-turn.webp`, `scan-plain.webp` and `vessels-found.webp` are made from the same CT sample; `heart-activity.png` is simulated. The `field-*.jpg` files are the still versions.
 - `doc/CV_Jalal.pdf`: replace this file to update the CV.
 
 To preview, run `python3 -m http.server` here and open http://localhost:8000.

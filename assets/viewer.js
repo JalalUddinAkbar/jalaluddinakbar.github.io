@@ -68,6 +68,13 @@
 
 
 
+
+
+
+
+
+
+
   const s = {yaw: -.62, pitch: .10, zoom: 1, mode: 0, spin: still ? 0 : 1, p: 0, target: 0, ready: false, seen: true, detail: 0};
   const TARGET = [58, -22, -6];                 // where the flight ends: a branching point in the left lung (mm)
   const DEEP = 7.5;                             // how far the scroll zooms in
