@@ -50,6 +50,7 @@ button[aria-pressed=false]{color:var(--grey)}
 .viewer canvas{cursor:grab;touch-action:pan-y;opacity:0;transition:opacity .5s}.viewer canvas:active{cursor:grabbing}.viewer canvas:focus-visible{outline-offset:-4px}
 .poster{object-fit:contain;object-position:92% 50%}
 :root[data-mode=dark] .poster,:root[data-mode=dark] .fields img{filter:invert(1) hue-rotate(180deg)}
+:root[data-mode=dark] .poster{mix-blend-mode:screen}
 .ready canvas{opacity:1}.ready .poster{visibility:hidden}.no3d canvas,.no3d .panel,.no3d .cue{display:none}
 .intro:has(.no3d){height:auto}
 .hello{position:absolute;inset:0;pointer-events:none;opacity:var(--fade);transform:translateY(calc((1 - var(--fade)) * -40px))}
