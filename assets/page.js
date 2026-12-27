@@ -4,6 +4,11 @@
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
   root.classList.add('js');
 
+  // mark the section being read in the menu
+  const links = all('.menu a[href^="#"]'), secs = links.map(a => $(a.hash.slice(1)));
+  const mark = () => { const y = innerHeight * .4; let k = -1; secs.forEach((x, i) => { if (x && x.getBoundingClientRect().top <= y) k = i; }); links.forEach((a, i) => i === k ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current')); };
+  addEventListener('scroll', mark, {passive: true}); mark();
+
   // filters
   const choose = (btns, key, items, match) => btns.forEach(b => b.addEventListener('click', () => {
     btns.forEach(x => x.setAttribute('aria-pressed', x === b)); items.forEach(i => match(i, b.dataset[key]));

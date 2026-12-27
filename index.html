@@ -19,7 +19,7 @@ function set(v){r.setAttribute("data-mode",v);var c=document.querySelector("meta
 if(b){b.lastElementChild.textContent=v==="dark"?"Light":"Dark";b.setAttribute("aria-label","Switch to "+(v==="dark"?"light":"dark")+" mode")}}
 set(m);document.addEventListener("DOMContentLoaded",function(){set(r.getAttribute("data-mode"))});
 document.addEventListener("click",function(e){if(!e.target.closest||!e.target.closest("#mode"))return;var v=r.getAttribute("data-mode")==="dark"?"light":"dark";set(v);try{localStorage.setItem("theme",v)}catch(x){}})})();</script>
-<link rel="stylesheet" href="assets/style.css?v=3e46b096">
+<link rel="stylesheet" href="assets/style.css?v=90a3a297">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Jalal Uddin Md Akbar","alternateName":"Jalal Uddin Akbar","jobTitle":"PhD Student and Graduate Research Assistant","affiliation":[{"@type":"CollegeOrUniversity","name":"The University of Texas at Dallas"},{"@type":"Organization","name":"UT Southwestern Medical Center"}],"url":"https://jalaluddinakbar.github.io/","sameAs":["https://scholar.google.com/citations?user=DZb_4WQAAAAJ","https://orcid.org/0009-0003-0305-1460","https://github.com/JalalUddinAkbar","https://www.linkedin.com/in/jalal-uddin-akbar-deeplearning/"]}
 </script>
@@ -58,14 +58,21 @@ document.addEventListener("click",function(e){if(!e.target.closest||!e.target.cl
 </header>
 
 <main>
-<section class="plain" id="about"><div class="page about">
+<section class="plain" id="about"><div class="page">
+  <h2>About</h2>
+  <div class="about">
   <img class="portrait" src="assets/portrait.jpg" width="640" height="800" alt="Jalal Uddin Md Akbar">
-  <div>
-    <h2>About</h2>
+  <div class="bio">
     <p class="lead">I teach AI to see clearly inside the human body.</p>
-    <p>I’m doing my PhD in Bioengineering in the joint UT Dallas and UT Southwestern program, advised by <a href="https://labs.utsouthwestern.edu/yang-lab/research-family">Dr. Jaewon Yang</a>. I work on making PET and SPECT scans more accurate, by correcting for patient movement and keeping the radiation dose low, so that doctors can trust what they see.</p>
+    <p>I’m doing my PhD in Bioengineering in the joint <strong>UT Dallas</strong> and <strong>UT Southwestern</strong> program, advised by <a href="https://labs.utsouthwestern.edu/yang-lab/research-family">Dr. Jaewon Yang</a>. I work on making PET and SPECT scans more accurate, by correcting for patient movement and keeping the radiation dose low, so that doctors can trust what they see.</p>
     <p>Before Dallas, I had a wonderful time in Taipei, working with <a href="https://sites.google.com/view/jcchen/%E6%8C%87%E5%B0%8E%E6%95%99%E6%8E%88">Prof. Jyh-Cheng Chen</a> at the <a href="https://sites.google.com/view/jcchen/%E9%A6%96%E9%A0%81/">BIPI Lab</a> on deep learning for PET.</p>
-    <p>I have a curious mind, and it keeps pushing me to build things for healthcare. Outside the lab, you’ll find me playing pool or badminton, lost in a good novel, or out with my camera. Some of my favorite shots are on <a href="https://www.flickr.com/photos/200944695@N02/">Flickr</a>.</p>
+    <p>I have a curious mind, and it keeps pushing me to build things for healthcare. Outside the lab, you’ll find me playing pool or badminton, lost in a good novel, or out with my camera.</p>
+    <ul class="off">
+      <li><a href="https://www.flickr.com/photos/200944695@N02/"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h4l2-3h6l2 3h4v13H3zM12 17a4 4 0 1 0 0-8 4 4 0 0 0 0 8"/></svg><span><b>Photography</b>My favorite shots, on Flickr</span></a></li>
+      <li><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.500C9.500 4.700 6 4.300 3 5v13c3-.7 6.500-.3 9 1.500 2.500-1.800 6-2.200 9-1.500V5c-3-.7-6.500-.3-9 1.500zM12 6.500v13"/></svg><span><b>A novel I loved</b><cite>Klara and the Sun</cite> by Kazuo Ishiguro</span></li>
+    </ul>
+    <p class="go"><a href="#publications">Publications</a><a href="doc/CV_Jalal.pdf">CV</a><a href="https://scholar.google.com/citations?user=DZb_4WQAAAAJ&amp;hl=en">Google Scholar</a><a href="https://github.com/JalalUddinAkbar">GitHub</a></p>
+  </div>
   </div>
 </div></section>
 
@@ -259,8 +266,8 @@ document.addEventListener("click",function(e){if(!e.target.closest||!e.target.cl
   <svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="land" x=".055" y="0" width=".945" height="1" color-interpolation-filters="sRGB"><feColorMatrix values="0 0 0 0 .96  0 0 0 0 .5  0 0 0 0 .72  0 3 0 0 -.36"/></filter><filter id="lights" x=".055" y="0" width=".945" height="1" color-interpolation-filters="sRGB"><feColorMatrix values="0 0 0 0 1  0 0 0 0 .86  0 0 0 0 .5  12 12 0 0 -12.8" result="p"/><feGaussianBlur in="p" stdDeviation="1.8" result="b"/><feComponentTransfer in="b" result="d"><feFuncA type="linear" slope="9" intercept="-.9"/></feComponentTransfer><feGaussianBlur in="d" stdDeviation=".3" result="core"/><feGaussianBlur in="d" stdDeviation="7" result="g"/><feComponentTransfer in="g" result="glow"><feFuncA type="linear" slope="3.2"/></feComponentTransfer><feMerge><feMergeNode in="glow"/><feMergeNode in="core"/><feMergeNode in="core"/></feMerge></filter><filter id="lights-s" x=".055" y="0" width=".945" height="1" color-interpolation-filters="sRGB"><feColorMatrix values="0 0 0 0 1  0 0 0 0 .86  0 0 0 0 .5  12 12 0 0 -12.8" result="p"/><feGaussianBlur in="p" stdDeviation=".9" result="b"/><feComponentTransfer in="b" result="d"><feFuncA type="linear" slope="16" intercept="-1"/></feComponentTransfer><feGaussianBlur in="d" stdDeviation=".3" result="core"/><feGaussianBlur in="d" stdDeviation="3.5" result="g"/><feComponentTransfer in="g" result="glow"><feFuncA type="linear" slope="3.2"/></feComponentTransfer><feMerge><feMergeNode in="glow"/><feMergeNode in="core"/><feMergeNode in="core"/></feMerge></filter></svg><span class="sea"><img class="land-dots" src="https://mapmyvisitors.com/map.png?cl=a8487f&amp;w=1000&amp;t=n&amp;d=K8Mq8EHeEi65bQLlJnlhqrhouBseY4tYfnCvUxfdq_Y&amp;co=7a1650&amp;cmo=ffb3d3&amp;cmn=ffd75e&amp;ct=ffffff" width="1000" height="490" alt="" onerror="document.getElementById('world').hidden=true"><img class="people" src="https://mapmyvisitors.com/map.png?cl=a8487f&amp;w=1000&amp;t=n&amp;d=K8Mq8EHeEi65bQLlJnlhqrhouBseY4tYfnCvUxfdq_Y&amp;co=7a1650&amp;cmo=ffb3d3&amp;cmn=ffd75e&amp;ct=ffffff" width="1000" height="490" alt=""></span>
   <span class="hi"><b>You are not the first here</b><span>Each light is a recent visitor, somewhere in the world.</span></span>
 </a></footer>
-<script src="assets/page.js?v=830bec1d"></script>
+<script src="assets/page.js?v=1e0018c2"></script>
 <script src="assets/fields.js?v=9b9ff8c9"></script>
-<script src="assets/viewer.js?v=dc0e9e49"></script>
+<script src="assets/viewer.js?v=54e39a0a"></script>
 </body>
 </html>
