@@ -1,14 +1,21 @@
-# Jalal Uddin Akbar — Personal Site
+# Academic site of Jalal Uddin Md Akbar
 
-Interactive 3D personal site of **Jalal Uddin Akbar**, PhD student in Bioengineering
-(joint UT Dallas / UT Southwestern program) and Graduate Research Assistant in the
-[SPECT & PET Imaging Lab (Yang Lab)](https://labs.utsouthwestern.edu/yang-lab) at
-UT Southwestern Medical Center, advised by Dr. Jaewon Yang.
+Plain HTML, CSS and one script. No build step and no libraries.
 
-The hero is a live, interactive 3D chest PET/CT point cloud: it breathes out of
-alignment, then AI registration locks the lesion into place. Drag to rotate,
-scrub the alignment slider, toggle CT/PET/Lesion layers.
+- `index.html`: all content. To add a paper, copy an `<li>` in the publications list.
+- `assets/style.css`: colours and type are set at the top.
+- `assets/viewer.js`: the 3D chest viewer. Colours and layers are in the list at the top.
+- `assets/chest.bin`: the 3D points, made from the 3D Slicer CTChest sample (see `assets/CT-DATA-LICENSE.txt`, which must stay with the site). The PET layer is simulated.
+- `assets/page.js`: light/dark switch, journey animation, filters, tools and contact form.
+- `assets/chest-detail.bin`: extra vessel points, loaded when the visitor starts to scroll.
+- `doc/CV_Jalal.pdf`: replace this file to update the CV.
 
-**Live:** https://jalaluddinakbar.github.io/
+To preview, run `python3 -m http.server` here and open http://localhost:8000.
 
-Single self-contained `index.html` — no libraries, no build step.
+Fonts: Gloock for headings and Figtree for text, both under the SIL Open Font License.
+Map outline: Natural Earth (public domain).
+
+## Visitor map
+
+The map in Contact is the MapMyVisitors image for this site (same id as the old site, so the count continues). It counts a visit each time it loads. Full numbers: https://mapmyvisitors.com/web/1bzg5
+Colors and glow are the `#land` and `#lights` filters in `index.html`.
