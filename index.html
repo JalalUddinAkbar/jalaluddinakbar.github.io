@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-mode="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -12,8 +12,14 @@
 <meta property="og:url" content="https://jalaluddinakbar.github.io/">
 <meta property="og:image" content="https://jalaluddinakbar.github.io/assets/chest-poster.png">
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
-<script>try{if(localStorage.getItem("mode")==="dark")document.documentElement.dataset.mode="dark"}catch{}</script>
-<link rel="stylesheet" href="assets/style.css">
+<meta name="theme-color" content="#0e0c12">
+<script>/* dark by default; the visitor's own choice is remembered */
+(function(){var r=document.documentElement,m="dark";try{if(localStorage.getItem("theme")==="light")m="light"}catch(e){}
+function set(v){r.setAttribute("data-mode",v);var c=document.querySelector("meta[name=theme-color]"),b=document.getElementById("mode");if(c)c.content=v==="dark"?"#0e0c12":"#ffffff";
+if(b){b.lastElementChild.textContent=v==="dark"?"Light":"Dark";b.setAttribute("aria-label","Switch to "+(v==="dark"?"light":"dark")+" mode")}}
+set(m);document.addEventListener("DOMContentLoaded",function(){set(r.getAttribute("data-mode"))});
+document.addEventListener("click",function(e){if(!e.target.closest||!e.target.closest("#mode"))return;var v=r.getAttribute("data-mode")==="dark"?"light":"dark";set(v);try{localStorage.setItem("theme",v)}catch(x){}})})();</script>
+<link rel="stylesheet" href="assets/style.css?v=9676d197">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Jalal Uddin Md Akbar","alternateName":"Jalal Uddin Akbar","jobTitle":"PhD Student and Graduate Research Assistant","affiliation":[{"@type":"CollegeOrUniversity","name":"The University of Texas at Dallas"},{"@type":"Organization","name":"UT Southwestern Medical Center"}],"url":"https://jalaluddinakbar.github.io/","sameAs":["https://scholar.google.com/citations?user=DZb_4WQAAAAJ","https://orcid.org/0009-0003-0305-1460","https://github.com/JalalUddinAkbar","https://www.linkedin.com/in/jalal-uddin-akbar-deeplearning/"]}
 </script>
@@ -26,8 +32,8 @@
 <a class="skip" href="#about">Skip to content</a>
 <nav class="site-nav" aria-label="Main"><div class="page">
   <a class="me" href="#top">Jalal Uddin Md Akbar</a>
-  <a href="#about">About</a><a href="#research">Research</a><a href="#journey">Journey</a><a href="#publications">Publications</a><a href="#tools">Tools</a><a href="#contact">Contact</a><a href="doc/CV_Jalal.pdf">CV</a>
-  <button type="button" id="mode" aria-pressed="false">Dark</button>
+  <div class="menu"><a href="#about">About</a><a href="#research">Research</a><a href="#journey">Journey</a><a href="#publications">Publications</a><a href="#tools">Tools</a><a href="#contact">Contact</a><a href="doc/CV_Jalal.pdf">CV</a></div>
+  <button type="button" id="mode" aria-label="Switch to light mode"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z"/></svg><span>Light</span></button>
 </div></nav>
 
 <header id="top">
@@ -247,7 +253,7 @@
   <svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="land" x=".055" y="0" width=".945" height="1" color-interpolation-filters="sRGB"><feColorMatrix values="0 0 0 0 .96  0 0 0 0 .5  0 0 0 0 .72  0 3 0 0 -.36"/></filter><filter id="lights" x=".055" y="0" width=".945" height="1" color-interpolation-filters="sRGB"><feColorMatrix values="0 0 0 0 1  0 0 0 0 .86  0 0 0 0 .5  12 12 0 0 -12.8" result="p"/><feGaussianBlur in="p" stdDeviation="1.8" result="b"/><feComponentTransfer in="b" result="d"><feFuncA type="linear" slope="9" intercept="-.9"/></feComponentTransfer><feGaussianBlur in="d" stdDeviation=".3" result="core"/><feGaussianBlur in="d" stdDeviation="7" result="g"/><feComponentTransfer in="g" result="glow"><feFuncA type="linear" slope="3.2"/></feComponentTransfer><feMerge><feMergeNode in="glow"/><feMergeNode in="core"/><feMergeNode in="core"/></feMerge></filter><filter id="lights-s" x=".055" y="0" width=".945" height="1" color-interpolation-filters="sRGB"><feColorMatrix values="0 0 0 0 1  0 0 0 0 .86  0 0 0 0 .5  12 12 0 0 -12.8" result="p"/><feGaussianBlur in="p" stdDeviation=".9" result="b"/><feComponentTransfer in="b" result="d"><feFuncA type="linear" slope="16" intercept="-1"/></feComponentTransfer><feGaussianBlur in="d" stdDeviation=".3" result="core"/><feGaussianBlur in="d" stdDeviation="3.5" result="g"/><feComponentTransfer in="g" result="glow"><feFuncA type="linear" slope="3.2"/></feComponentTransfer><feMerge><feMergeNode in="glow"/><feMergeNode in="core"/><feMergeNode in="core"/></feMerge></filter></svg><span class="sea"><img class="land-dots" src="https://mapmyvisitors.com/map.png?cl=a8487f&amp;w=1000&amp;t=n&amp;d=K8Mq8EHeEi65bQLlJnlhqrhouBseY4tYfnCvUxfdq_Y&amp;co=7a1650&amp;cmo=ffb3d3&amp;cmn=ffd75e&amp;ct=ffffff" width="1000" height="490" alt="" onerror="document.getElementById('world').hidden=true"><img class="people" src="https://mapmyvisitors.com/map.png?cl=a8487f&amp;w=1000&amp;t=n&amp;d=K8Mq8EHeEi65bQLlJnlhqrhouBseY4tYfnCvUxfdq_Y&amp;co=7a1650&amp;cmo=ffb3d3&amp;cmn=ffd75e&amp;ct=ffffff" width="1000" height="490" alt=""></span>
   <span class="hi"><b>You are not the first here</b><span>Each light is a recent visitor, somewhere in the world.</span></span>
 </a></footer>
-<script src="assets/page.js"></script>
-<script src="assets/viewer.js"></script>
+<script src="assets/page.js?v=830bec1d"></script>
+<script src="assets/viewer.js?v=509d0f2a"></script>
 </body>
 </html>

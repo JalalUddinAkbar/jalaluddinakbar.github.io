@@ -2,11 +2,11 @@
 
 Plain HTML, CSS and one script. No build step and no libraries.
 
-- `index.html`: all content. To add a paper, copy an `<li>` in the publications list.
+- `index.html`: all content, plus the light/dark switch (dark is the default). To add a paper, copy an `<li>` in the publications list.
 - `assets/style.css`: colours and type are set at the top.
 - `assets/viewer.js`: the 3D chest viewer. Colours and layers are in the list at the top.
 - `assets/chest.bin`: the 3D points, made from the 3D Slicer CTChest sample (see `assets/CT-DATA-LICENSE.txt`, which must stay with the site). The PET layer is simulated.
-- `assets/page.js`: light/dark switch, journey animation, filters, tools and contact form.
+- `assets/page.js`: journey animation, filters, tools and contact form.
 - `assets/chest-detail.bin`: extra vessel points, loaded when the visitor starts to scroll.
 - `doc/CV_Jalal.pdf`: replace this file to update the CV.
 

@@ -1,13 +1,8 @@
-// light/dark switch, journey, filters, tools and contact form
+// journey, filters, tools and contact form
 (() => {
   const root = document.documentElement, $ = id => document.getElementById(id), all = (q, e = document) => [...e.querySelectorAll(q)];
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
   root.classList.add('js');
-
-  // light / dark
-  const mode = $('mode'), show = () => mode.setAttribute('aria-pressed', root.dataset.mode === 'dark');
-  mode.addEventListener('click', () => { root.dataset.mode = root.dataset.mode === 'dark' ? 'light' : 'dark'; show(); try { localStorage.setItem('mode', root.dataset.mode); } catch {} });
-  show();
 
   // filters
   const choose = (btns, key, items, match) => btns.forEach(b => b.addEventListener('click', () => {

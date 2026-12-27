@@ -4,7 +4,7 @@
   const root = document.getElementById('viewer'), canvas = document.getElementById('chest'), intro = document.getElementById('intro');
   const $ = id => document.getElementById(id);
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const gl = canvas.getContext('webgl', {alpha: true, antialias: true, premultipliedAlpha: false});
+  const gl = canvas.getContext('webgl', {alpha: false, antialias: true});
   if (!gl) { root.classList.add('no3d'); return; }
 
   // number of points, colour, opacity, size, shown at start
@@ -65,6 +65,8 @@
 
 
 
+
+
   const s = {yaw: -.62, pitch: .10, zoom: 1, mode: 0, spin: still ? 0 : 1, p: 0, target: 0, ready: false, seen: true, detail: 0};
   const TARGET = [58, -22, -6];                 // where the flight ends: a branching point in the left lung (mm)
   const DEEP = 7.5;                             // how far the scroll zooms in
@@ -90,7 +92,8 @@
     const dpr = Math.min(2, devicePixelRatio || 1), W = canvas.clientWidth, H = canvas.clientHeight, night = dark();
     if (canvas.width !== Math.round(W * dpr) || canvas.height !== Math.round(H * dpr)) { canvas.width = Math.round(W * dpr); canvas.height = Math.round(H * dpr); }
     gl.viewport(0, 0, canvas.width, canvas.height);
-    gl.clearColor(1, 1, 1, 0); gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
+    night ? gl.clearColor(.055, .047, .071, 1) : gl.clearColor(1, 1, 1, 1);   // solid: some phones show a transparent canvas as white
+    gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
     const m = small(), base = m ? Math.min(H * .5 / 330, W / 330) : Math.min(H / 385, W / 330);
     const k = base * Math.pow(DEEP * (m ? 1.25 : 1), f) * s.zoom, yaw = s.yaw + f * .75, pitch = s.pitch + f * .12;
     const cy = Math.cos(yaw), sy = Math.sin(yaw), cx = Math.cos(pitch), sx = Math.sin(pitch), T = TARGET;
@@ -107,7 +110,7 @@
       if (!l.on) continue;
       const solid = l.alpha === 1, v = l.id === 'vessels', near = clamp((k / base - 1) / 1.5);
       gl.depthMask(solid); solid ? gl.disable(gl.BLEND) : gl.enable(gl.BLEND);
-      gl.uniform1f(U.isVessel, v ? 1 : 0); gl.uniform3fv(U.ca, l.a); gl.uniform3fv(U.cb, l.b); gl.uniform1f(U.alpha, solid ? 1 : l.alpha * (1 - .8 * near));
+      gl.uniform1f(U.isVessel, v ? 1 : 0); gl.uniform3fv(U.ca, l.a); gl.uniform3fv(U.cb, l.b); gl.uniform1f(U.alpha, solid ? 1 : Math.min(1, l.alpha * (night && l.id === 'bone' ? 1.7 : 1)) * (1 - .8 * near));
       gl.uniform1f(U.px, dpr * Math.max(1.1, l.size * Math.min(1.6, Math.sqrt(k / 1.9)), near * k * (v ? (detail ? .82 : 1.3) : .5)));
       gl.drawArrays(gl.POINTS, l.start, m && near === 0 ? Math.round(l.n * .6) : l.n);
       if (v && detail && near > 0) { bind(detail); gl.drawArrays(gl.POINTS, 0, s.detail); bind(main); }
